@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interface do BD</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <section class="d-flex flex-column justify-content-center align-items-center">
+        <h2>Inserir nova tarefa</h2>
+        <div class="">
+            <input type="text" placeholder="Título" id="titulo-tarefa">
+            <input type="text" placeholder="Descrição" id="descricao-tarefa">
+            <input type="text" placeholder="Status" id="status-tarefa">
+            <input type="text" placeholder="Prioridade" id="prioridade-tarefa">
+            <input type="text" placeholder="Criação (agora)" id="criacao-tarefa">
+            <input type="text" placeholder="Conclusão (pendente)" id="conclusao-tarefa">
+            <label>Ativo: <input type="checkbox" id="ativo-tarefa"></label>
+            <button id="submeter" class="mt-2" type="submit">Adicionar</button>
+        </div>
+    </section>
+    <div class="linha"></div>
+    <section class="d-flex flex-column justify-content-center align-items-center mt-4">
+        <h2>Pesquisar uma tarefa</h2>
+        <div class="">
+            <input type="text" placeholder="Título da tarefa" id="pesquisar-titulo-tarefa">
+            <button id="pesquisar" class="mt-2" type="submit">Pesquisar</button>
+        </div>
+        <table class="tabela-pesquisa mt-4"></table>
+    </section>
+    <div class="linha"></div>
+    <section class="d-flex flex-column justify-content-center align-items-center mt-4">
+        <h2>Deletar uma tarefa</h2>
+        <div class="">
+            <input type="text" placeholder="Título da tarefa" id="deletar-titulo-tarefa">
+            <button id="deletar" class="mt-2" type="submit">Deletar</button>
+        </div>
+    </section>
+    <div class="linha"></div>
+    <section class="d-flex flex-column justify-content-center align-items-center mt-4">
+        <h2>Alterar uma tarefa (Insira o título e mude apenas o que for preciso)</h2>
+        <div class="">
+            <input type="text" placeholder="Digite o título da tarefa" id="original-titulo-tarefa">
+            <input type="text" placeholder="Digite o novo título" id="novo-titulo-tarefa">
+            <input type="text" placeholder="Descrição " id="novo-descricao-tarefa">
+            <input type="text" placeholder="Status" id="novo-status-tarefa">
+            <input type="text" placeholder="Prioridade" id="novo-prioridade-tarefa">
+            <input type="text" placeholder="Criação (agora)" id="novo-criacao-tarefa">
+            <input type="text" placeholder="Conclusão (pendente)" id="novo-conclusao-tarefa">
+            <label>Ativo: <input type="checkbox" id="novo-ativo-tarefa"></label>
+            <button id="alterar" class="mt-2" type="submit">Atualizar</button>
+        </div>
+    </section>
+    <div class="linha"></div>
+    <table class="mt-4 tabela-main">
+        <!--Adicionar tabela-->
+    </table>
+<script src="script.js">
+</script>
+</body>
+</html>
