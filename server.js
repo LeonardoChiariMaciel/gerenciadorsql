@@ -63,7 +63,6 @@ app.get('/tarefas/:titulo', async (req, res) => {
 });
 
 app.post('/tarefas', async (req, res) => {
-    // don't call SQL functions from JS (e.g. NOW()). Use SQL NOW() in the query.
     const { titulo, desc, status, prioridade, ativo } = req.body;
     try {
         await pool.query(
@@ -73,7 +72,6 @@ app.post('/tarefas', async (req, res) => {
             `,
             [titulo, desc, status, prioridade, ativo]
         );
-        // respond so the client doesn't hang
         res.status(201).json({ message: 'Tarefa inserida' });
     }
     catch (err) {
